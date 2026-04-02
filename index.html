@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Index of / the.flow</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #000;
+      color: #fff;
+      font-family: 'Menlo', 'Monaco', 'Courier New', monospace;
+      font-size: 13px;
+      line-height: 1.6;
+      padding: 40px;
+    }
+
+    h1 {
+      font-size: 13px;
+      font-weight: normal;
+      margin-bottom: 8px;
+      color: #fff;
+    }
+
+    hr {
+      border: none;
+      border-top: 1px solid #333;
+      margin-bottom: 24px;
+    }
+
+    .dir-listing {
+      width: 100%;
+    }
+
+    .dir-listing table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .dir-listing th {
+      text-align: left;
+      color: #555;
+      font-weight: normal;
+      padding: 2px 20px 8px 0;
+      border-bottom: 1px solid #222;
+      margin-bottom: 4px;
+    }
+
+    .dir-listing td {
+      padding: 2px 20px 2px 0;
+      vertical-align: top;
+      white-space: nowrap;
+    }
+
+    .dir-listing tr:hover td {
+      background-color: #0a0a0a;
+    }
+
+    a {
+      color: #fff;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .folder > a {
+      color: #fff;
+    }
+
+    .file > a {
+      color: #888;
+    }
+
+    .icon {
+      color: #444;
+      padding-right: 8px;
+      user-select: none;
+    }
+
+    .folder .icon {
+      color: #555;
+    }
+
+    .indent {
+      display: inline-block;
+    }
+
+    .col-name {
+      width: 60%;
+    }
+
+    .col-type {
+      width: 20%;
+      color: #444;
+    }
+
+    .col-size {
+      width: 20%;
+      color: #444;
+      text-align: right;
+    }
+
+    .separator {
+      color: #222;
+      user-select: none;
+      padding: 4px 0;
+    }
+
+    .tree-line {
+      color: #2a2a2a;
+      user-select: none;
+    }
+
+    footer {
+      margin-top: 40px;
+      color: #333;
+      font-size: 11px;
+      border-top: 1px solid #1a1a1a;
+      padding-top: 16px;
+    }
+
+    .cursor {
+      display: inline-block;
+      width: 8px;
+      height: 13px;
+      background: #fff;
+      animation: blink 1s step-end infinite;
+      vertical-align: text-bottom;
+      margin-left: 2px;
+    }
+
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+
+    .header-path {
+      color: #444;
+    }
+
+    .toggle {
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .toggle:hover {
+      color: #fff;
+    }
+
+    .children {
+      display: none;
+    }
+
+    .children.open {
+      display: table-row-group;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Index of / <span style="color:#555">the.flow</span><span class="cursor"></span></h1>
+  <hr>
+
+  <div class="dir-listing">
+    <table>
+      <thead>
+        <tr>
+          <th class="col-name">name</th>
+          <th class="col-type">type</th>
+        </tr>
+      </thead>
+      <tbody>
+
+        <!-- Ø1_In -->
+        <tr class="folder toggle" onclick="toggleDir('o1')">
+          <td class="col-name"><span class="icon">▶</span>Ø1_In.</td>
+          <td class="col-type">folder</td>
+        </tr>
+        <tbody id="o1" class="children">
+          <tr class="folder toggle" onclick="toggleDir('o1-only')">
+            <td class="col-name"><span style="display:inline-block;width:20px"></span><span class="icon">▶</span>˚the only way</td>
+            <td class="col-type">folder</td>
+          </tr>
+          <tbody id="o1-only" class="children">
+            <tr class="folder toggle" onclick="toggleDir('o1-final')">
+              <td class="col-name"><span style="display:inline-block;width:40px"></span><span class="icon">▶</span>A final solution.</td>
+              <td class="col-type">folder</td>
+            </tr>
+            <tbody id="o1-final" class="children">
+              <tr class="file"><td class="col-name"><span style="display:inline-block;width:60px"></span><span class="icon">—</span><a href="Ø1_In./˚the only way/A final solution./log_A final solution.pdf">log_A final solution.pdf</a></td><td class="col-type">pdf</td></tr>
+              <tr class="file"><td class="col-name"><span style="display:inline-block;width:60px"></span><span class="icon">—</span><a href="Ø1_In./˚the only way/A final solution./˚mission_A final solution.pdf">˚mission_A final solution.pdf</a></td><td class="col-type">pdf</td></tr>
+            </tbody>
+            <tr class="folder toggle" onclick="toggleDir('o1-key')">
+              <td class="col-name"><span style="display:inline-block;width:40px"></span><span class="icon">▶</span>˚the masters key.</td>
+              <td class="col-type">folder</td>
+            </tr>
+            <tbody id="o1-key" class="children">
+              <tr class="file"><td class="col-name"><span style="display:inline-block;width:60px"></span><span class="icon">—</span><a href="Ø1_In./˚the only way/˚the masters key./˚mission_The masters key.pdf">˚mission_The masters key.pdf</a></td><td class="col-type">pdf</td></tr>
+            </tbody>
+          </tbody>
+          <tr class="separator"><td colspan="2"><span style="display:inline-block;width:20px"></span><span style="color:#1f1f1f">— — — — — — — — — — — — — — — —</span></td></tr>
+          <tr class="file"><td class="col-name"><span style="display:inline-block;width:20px"></span><span class="icon">—</span>Screen Shot 2025-11-26 × 29 images</td><td class="col-type">png</td></tr>
+        </tbody>
+
+        <!-- Ø2_Through -->
+        <tr class="folder toggle" onclick="toggleDir('o2')">
+          <td class="col-name"><span class="icon">▶</span>Ø2_Through.</td>
+          <td class="col-type">folder</td>
+        </tr>
+        <tbody id="o2" class="children">
+          <tr class="folder toggle" onclick="toggleDir('o2-current')">
+            <td class="col-name"><span style="display:inline-block;width:20px"></span><span class="icon">▶</span>˚a shifty current</td>
+            <td class="col-type">folder</td>
+          </tr>
+          <tbody id="o2-current" class="children">
+            <tr class="file"><td class="col-name"><span style="display:inline-block;width:40px"></span><span class="icon">—</span>9 images</td><td class="col-type">mixed</td></tr>
+          </tbody>
+          <tr class="file"><td class="col-name"><span style="display:inline-block;width:20px"></span><span class="icon">—</span>Screen Shot 2025 × 4 images</td><td class="col-type">png</td></tr>
+        </tbody>
+
+        <!-- Ø3_Out -->
+        <tr class="folder toggle" onclick="toggleDir('o3')">
+          <td class="col-name"><span class="icon">▶</span>Ø3_Out.</td>
+          <td class="col-type">folder</td>
+        </tr>
+        <tbody id="o3" class="children">
+          <tr class="folder"><td class="col-name"><span style="display:inline-block;width:20px"></span><span class="icon">—</span>The product.</td><td class="col-type">folder</td></tr>
+          <tr class="folder"><td class="col-name"><span style="display:inline-block;width:20px"></span><span class="icon">—</span>The story.</td><td class="col-type">folder</td></tr>
+          <tr class="folder"><td class="col-name"><span style="display:inline-block;width:20px"></span><span class="icon">—</span>˚a subtle queue</td><td class="col-type">folder</td></tr>
+        </tbody>
+
+        <!-- Ø4_Between -->
+        <tr class="folder toggle" onclick="toggleDir('o4')">
+          <td class="col-name"><span class="icon">▶</span>Ø4_Between.</td>
+          <td class="col-type">folder</td>
+        </tr>
+        <tbody id="o4" class="children">
+          <tr class="folder"><td class="col-name"><span style="display:inline-block;width:20px"></span><span class="icon">—</span>lilis.wʌy™</td><td class="col-type">folder</td></tr>
+          <tr class="folder"><td class="col-name"><span style="display:inline-block;width:20px"></span><span class="icon">—</span>ofleast.resistancɜ⧜</td><td class="col-type">folder</td></tr>
+          <tr class="folder toggle" onclick="toggleDir('o4-cov')">
+            <td class="col-name"><span style="display:inline-block;width:20px"></span><span class="icon">▶</span>thecov.ɛ⌣</td>
+            <td class="col-type">folder</td>
+          </tr>
+          <tbody id="o4-cov" class="children">
+            <tr class="folder"><td class="col-name"><span style="display:inline-block;width:40px"></span><span class="icon">—</span>Bluesky.</td><td class="col-type">folder</td></tr>
+            <tr class="folder"><td class="col-name"><span style="display:inline-block;width:40px"></span><span class="icon">—</span>Clapper.</td><td class="col-type">folder</td></tr>
+            <tr class="folder"><td class="col-name"><span style="display:inline-block;width:40px"></span><span class="icon">—</span>LinkedIn.</td><td class="col-type">folder</td></tr>
+            <tr class="folder toggle" onclick="toggleDir('o4-meta')">
+              <td class="col-name"><span style="display:inline-block;width:40px"></span><span class="icon">▶</span>Meta.</td>
+              <td class="col-type">folder</td>
+            </tr>
+            <tbody id="o4-meta" class="children">
+              <tr class="folder"><td class="col-name"><span style="display:inline-block;width:60px"></span><span class="icon">—</span>Facebook.</td><td class="col-type">folder</td></tr>
+              <tr class="folder"><td class="col-name"><span style="display:inline-block;width:60px"></span><span class="icon">—</span>Instagram.</td><td class="col-type">folder</td></tr>
+              <tr class="folder"><td class="col-name"><span style="display:inline-block;width:60px"></span><span class="icon">—</span>Threads.</td><td class="col-type">folder</td></tr>
+            </tbody>
+            <tr class="folder"><td class="col-name"><span style="display:inline-block;width:40px"></span><span class="icon">—</span>Reddit.</td><td class="col-type">folder</td></tr>
+            <tr class="folder"><td class="col-name"><span style="display:inline-block;width:40px"></span><span class="icon">—</span>Soundcloud.</td><td class="col-type">folder</td></tr>
+            <tr class="folder toggle" onclick="toggleDir('o4-spotify')">
+              <td class="col-name"><span style="display:inline-block;width:40px"></span><span class="icon">▶</span>Spotify.</td>
+              <td class="col-type">folder</td>
+            </tr>
+            <tbody id="o4-spotify" class="children">
+              <tr class="folder"><td class="col-name"><span style="display:inline-block;width:60px"></span><span class="icon">—</span>01 - A book of rules.</td><td class="col-type">folder</td></tr>
+              <tr class="folder"><td class="col-name"><span style="display:inline-block;width:60px"></span><span class="icon">—</span>02 - The Museum of music.</td><td class="col-type">folder</td></tr>
+              <tr class="folder"><td class="col-name"><span style="display:inline-block;width:60px"></span><span class="icon">—</span>03 - This is the time.</td><td class="col-type">folder</td></tr>
+              <tr class="folder toggle" onclick="toggleDir('o4-genre')">
+                <td class="col-name"><span style="display:inline-block;width:60px"></span><span class="icon">▶</span>The Genre.</td>
+                <td class="col-type">folder</td>
+              </tr>
+              <tbody id="o4-genre" class="children">
+                <tr class="folder"><td class="col-name"><span style="display:inline-block;width:80px"></span><span class="icon">—</span>Genre - Punk.</td><td class="col-type">folder</td></tr>
+                <tr class="folder"><td class="col-name"><span style="display:inline-block;width:80px"></span><span class="icon">—</span>Genre - Tropigoth.</td><td class="col-type">folder</td></tr>
+              </tbody>
+              <tr class="folder"><td class="col-name"><span style="display:inline-block;width:60px"></span><span class="icon">—</span>˚profile</td><td class="col-type">folder</td></tr>
+            </tbody>
+            <tr class="folder"><td class="col-name"><span style="display:inline-block;width:40px"></span><span class="icon">—</span>Tiktok.</td><td class="col-type">folder</td></tr>
+            <tr class="folder"><td class="col-name"><span style="display:inline-block;width:40px"></span><span class="icon">—</span>Twitter.</td><td class="col-type">folder</td></tr>
+            <tr class="folder"><td class="col-name"><span style="display:inline-block;width:40px"></span><span class="icon">—</span>Youtube.</td><td class="col-type">folder</td></tr>
+            <tr class="folder"><td class="col-name"><span style="display:inline-block;width:40px"></span><span class="icon">—</span>˚a rolly tide</td><td class="col-type">folder</td></tr>
+          </tbody>
+
+          <!-- theathen.eum -->
+          <tr class="folder toggle" onclick="toggleDir('o4-ath')">
+            <td class="col-name"><span style="display:inline-block;width:20px"></span><span class="icon">▶</span>˚theathen.eum⎚</td>
+            <td class="col-type">folder</td>
+          </tr>
+          <tbody id="o4-ath" class="children">
+            <tr class="folder toggle" onclick="toggleDir('o4-assets')">
+              <td class="col-name"><span style="display:inline-block;width:40px"></span><span class="icon">▶</span>Assets.</td>
+              <td class="col-type">folder</td>
+            </tr>
+            <tbody id="o4-assets" class="children">
+              <tr class="folder toggle" onclick="toggleDir('o4-coa')">
+                <td class="col-name"><span style="display:inline-block;width:60px"></span><span class="icon">▶</span>the.coʌ</td>
+                <td class="col-type">folder</td>
+              </tr>
+              <tbody id="o4-coa" class="children">
+                <tr class="folder toggle" onclick="toggleDir('o4-coa-admin')">
+                  <td class="col-name"><span style="display:inline-block;width:80px"></span><span class="icon">▶</span>Administration.</td>
+                  <td class="col-type">folder</td>
+                </tr>
+                <tbody id="o4-coa-admin" class="children">
+                  <tr class="folder"><td class="col-name"><span style="display:inline-block;width:100px"></span><span class="icon">—</span>How it goes.</td><td class="col-type">folder</td></tr>
+                  <tr class="folder"><td class="col-name"><span style="display:inline-block;width:100px"></span><span class="icon">—</span>How it is.</td><td class="col-type">folder</td></tr>
+                  <tr class="folder"><td class="col-name"><span style="display:inline-block;width:100px"></span><span class="icon">—</span>How it was.</td><td class="col-type">folder</td></tr>
+                  <tr class="file"><td class="col-name"><span style="display:inline-block;width:100px"></span><span class="icon">—</span><a href="#">˚case_the.coʌ.pdf</a></td><td class="col-type">pdf</td></tr>
+                  <tr class="file"><td class="col-name"><span style="display:inline-block;width:100px"></span><span class="icon">—</span><a href="#">˚code_the.coʌ.pdf</a></td><td class="col-type">pdf</td></tr>
+                </tbody>
+                <tr class="folder toggle" onclick="toggleDir('o4-coa-ops')">
+                  <td class="col-name"><span style="display:inline-block;width:80px"></span><span class="icon">▶</span>Operations.</td>
+                  <td class="col-type">folder</td>
+                </tr>
+                <tbody id="o4-coa-ops" class="children">
+                  <tr class="folder"><td class="col-name"><span style="display:inline-block;width:100px"></span><span class="icon">—</span>A present temp.</td><td class="col-type">folder</td></tr>
+                  <tr class="folder"><td class="col-name"><span style="display:inline-block;width:100px"></span><span class="icon">—</span>The first truth.</td><td class="col-type">folder</td></tr>
+                  <tr class="folder"><td class="col-name"><span style="display:inline-block;width:100px"></span><span class="icon">—</span>To stand down.</td><td class="col-type">folder</td></tr>
+                  <tr class="folder"><td class="col-name"><span style="display:inline-block;width:100px"></span><span class="icon">—</span>˚in the field</td><td class="col-type">folder</td></tr>
+                </tbody>
+                <tr class="folder"><td class="col-name"><span style="display:inline-block;width:80px"></span><span class="icon">—</span>˚the.coʌ_enterprise</td><td class="col-type">folder</td></tr>
+                <tr class="folder"><td class="col-name"><span style="display:inline-block;width:80px"></span><span class="icon">—</span>˚the.coʌ_legacy</td><td class="col-type">folder</td></tr>
+                <tr class="folder"><td class="col-name"><span style="display:inline-block;width:80px"></span><span class="icon">—</span>˚the.coʌ_vision</td><td class="col-type">folder</td></tr>
+              </tbody>
+
+              <tr class="folder toggle" onclick="toggleDir('o4-norb')">
+                <td class="col-name"><span style="display:inline-block;width:60px"></span><span class="icon">▶</span>thewʌyof.norb</td>
+                <td class="col-type">folder</td>
+              </tr>
+              <tbody id="o4-norb" class="children">
+                <tr class="folder"><td class="col-name"><span style="display:inline-block;width:80px"></span><span class="icon">—</span>Administration.</td><td class="col-type">folder</td></tr>
+                <tr class="folder toggle" onclick="toggleDir('o4-norb-legacy')">
+                  <td class="col-name"><span style="display:inline-block;width:80px"></span><span class="icon">▶</span>˚two.norb_legacy.</td>
+                  <td class="col-type">folder</td>
+                </tr>
+                <tbody id="o4-norb-legacy" class="children">
+                  <tr class="folder"><td class="col-name"><span style="display:inline-block;width:100px"></span><span class="icon">—</span>A moment of my time.</td><td class="col-type">folder</td></tr>
+                  <tr class="folder"><td class="col-name"><span style="display:inline-block;width:100px"></span><span class="icon">—</span>Previously on...</td><td class="col-type">folder</td></tr>
+                  <tr class="folder"><td class="col-name"><span style="display:inline-block;width:100px"></span><span class="icon">—</span>The book of Norb.</td><td class="col-type">folder</td></tr>
+                  <tr class="folder"><td class="col-name"><span style="display:inline-block;width:100px"></span><span class="icon">—</span>˚mood</td><td class="col-type">folder</td></tr>
+                </tbody>
+                <tr class="folder"><td class="col-name"><span style="display:inline-block;width:80px"></span><span class="icon">—</span>˚two.norb_enterprise.</td><td class="col-type">folder</td></tr>
+                <tr class="folder"><td class="col-name"><span style="display:inline-block;width:80px"></span><span class="icon">—</span>˚two.norb_vision.</td><td class="col-type">folder</td></tr>
+              </tbody>
+              <tr class="folder"><td class="col-name"><span style="display:inline-block;width:60px"></span><span class="icon">—</span>˚a specularity</td><td class="col-type">folder</td></tr>
+            </tbody>
+
+            <tr class="folder toggle" onclick="toggleDir('o4-evidence')">
+              <td class="col-name"><span style="display:inline-block;width:40px"></span><span class="icon">▶</span>Evidence.</td>
+              <td class="col-type">folder</td>
+            </tr>
+            <tbody id="o4-evidence" class="children">
+              <tr class="folder"><td class="col-name"><span style="display:inline-block;width:60px"></span><span class="icon">—</span>2025</td><td class="col-type">folder</td></tr>
+              <tr class="folder"><td class="col-name"><span style="display:inline-block;width:60px"></span><span class="icon">—</span>˚internal</td><td class="col-type">folder</td></tr>
+            </tbody>
+
+            <tr class="folder"><td class="col-name"><span style="display:inline-block;width:40px"></span><span class="icon">—</span>Transmission.</td><td class="col-type">folder</td></tr>
+          </tbody>
+        </tbody>
+
+        <!-- Ø5_Around -->
+        <tr class="folder toggle" onclick="toggleDir('o5')">
+          <td class="col-name"><span class="icon">▶</span>Ø5_Around.</td>
+          <td class="col-type">folder</td>
+        </tr>
+        <tbody id="o5" class="children">
+          <tr class="folder toggle" onclick="toggleDir('o5-release')">
+            <td class="col-name"><span style="display:inline-block;width:20px"></span><span class="icon">▶</span>Le petite release.</td>
+            <td class="col-type">folder</td>
+          </tr>
+          <tbody id="o5-release" class="children">
+            <tr class="folder"><td class="col-name"><span style="display:inline-block;width:40px"></span><span class="icon">—</span>Buy the ticket.</td><td class="col-type">folder</td></tr>
+            <tr class="folder"><td class="col-name"><span style="display:inline-block;width:40px"></span><span class="icon">—</span>˚testing</td><td class="col-type">folder</td></tr>
+          </tbody>
+          <tr class="folder"><td class="col-name"><span style="display:inline-block;width:20px"></span><span class="icon">—</span>˚the daillies</td><td class="col-type">folder</td></tr>
+        </tbody>
+
+        <!-- Ø6_About -->
+        <tr class="folder toggle" onclick="toggleDir('o6')">
+          <td class="col-name"><span class="icon">▶</span>Ø6_About.</td>
+          <td class="col-type">folder</td>
+        </tr>
+        <tbody id="o6" class="children">
+          <tr class="folder toggle" onclick="toggleDir('o6-compound')">
+            <td class="col-name"><span style="display:inline-block;width:20px"></span><span class="icon">▶</span>A compound interest.</td>
+            <td class="col-type">folder</td>
+          </tr>
+          <tbody id="o6-compound" class="children">
+            <tr class="file"><td class="col-name"><span style="display:inline-block;width:40px"></span><span class="icon">—</span><a href="#">Alice Bag.png</a></td><td class="col-type">png</td></tr>
+            <tr class="file"><td class="col-name"><span style="display:inline-block;width:40px"></span><span class="icon">—</span><a href="#">Alvin Lucia.png</a></td><td class="col-type">png</td></tr>
+            <tr class="file"><td class="col-name"><span style="display:inline-block;width:40px"></span><span class="icon">—</span><a href="#">Darryl Jenifer.JPG</a></td><td class="col-type">jpg</td></tr>
+            <tr class="file"><td class="col-name"><span style="display:inline-block;width:40px"></span><span class="icon">—</span><a href="#">Tabaco.PNG</a></td><td class="col-type">png</td></tr>
+            <tr class="file"><td class="col-name"><span style="display:inline-block;width:40px"></span><span class="icon">—</span><a href="#">Zipf's law.png</a></td><td class="col-type">png</td></tr>
+          </tbody>
+          <tr class="folder toggle" onclick="toggleDir('o6-aoc')">
+            <td class="col-name"><span style="display:inline-block;width:20px"></span><span class="icon">▶</span>˚the.ʌoc</td>
+            <td class="col-type">folder</td>
+          </tr>
+          <tbody id="o6-aoc" class="children">
+            <tr class="folder"><td class="col-name"><span style="display:inline-block;width:40px"></span><span class="icon">—</span>Active.</td><td class="col-type">folder</td></tr>
+            <tr class="folder"><td class="col-name"><span style="display:inline-block;width:40px"></span><span class="icon">—</span>Inactive.</td><td class="col-type">folder</td></tr>
+            <tr class="folder"><td class="col-name"><span style="display:inline-block;width:40px"></span><span class="icon">—</span>Watchlist.</td><td class="col-type">folder</td></tr>
+            <tr class="folder"><td class="col-name"><span style="display:inline-block;width:40px"></span><span class="icon">—</span>˚deferred</td><td class="col-type">folder</td></tr>
+          </tbody>
+        </tbody>
+
+        <!-- Ø7_Without -->
+        <tr class="folder toggle" onclick="toggleDir('o7')">
+          <td class="col-name"><span class="icon">▶</span>Ø7_Without.</td>
+          <td class="col-type">folder</td>
+        </tr>
+        <tbody id="o7" class="children">
+          <tr class="folder toggle" onclick="toggleDir('o7-asset')">
+            <td class="col-name"><span style="display:inline-block;width:20px"></span><span class="icon">▶</span>A potential asset.</td>
+            <td class="col-type">folder</td>
+          </tr>
+          <tbody id="o7-asset" class="children">
+            <tr class="folder"><td class="col-name"><span style="display:inline-block;width:40px"></span><span class="icon">—</span>Administration.</td><td class="col-type">folder</td></tr>
+            <tr class="folder"><td class="col-name"><span style="display:inline-block;width:40px"></span><span class="icon">—</span>Intelligence.</td><td class="col-type">folder</td></tr>
+            <tr class="folder"><td class="col-name"><span style="display:inline-block;width:40px"></span><span class="icon">—</span>Operations.</td><td class="col-type">folder</td></tr>
+            <tr class="folder"><td class="col-name"><span style="display:inline-block;width:40px"></span><span class="icon">—</span>˚øøøø_enterprise.</td><td class="col-type">folder</td></tr>
+            <tr class="folder"><td class="col-name"><span style="display:inline-block;width:40px"></span><span class="icon">—</span>˚øøøø_legacy.</td><td class="col-type">folder</td></tr>
+            <tr class="folder"><td class="col-name"><span style="display:inline-block;width:40px"></span><span class="icon">—</span>˚øøøø_vision.</td><td class="col-type">folder</td></tr>
+          </tbody>
+          <tr class="folder toggle" onclick="toggleDir('o7-proj')">
+            <td class="col-name"><span style="display:inline-block;width:20px"></span><span class="icon">▶</span>A projected temp.</td>
+            <td class="col-type">folder</td>
+          </tr>
+          <tbody id="o7-proj" class="children">
+            <tr class="folder"><td class="col-name"><span style="display:inline-block;width:40px"></span><span class="icon">—</span>Send.</td><td class="col-type">folder</td></tr>
+            <tr class="folder"><td class="col-name"><span style="display:inline-block;width:40px"></span><span class="icon">—</span>Shape.</td><td class="col-type">folder</td></tr>
+            <tr class="folder"><td class="col-name"><span style="display:inline-block;width:40px"></span><span class="icon">—</span>Source.</td><td class="col-type">folder</td></tr>
+          </tbody>
+          <tr class="folder toggle" onclick="toggleDir('o7-thought')">
+            <td class="col-name"><span style="display:inline-block;width:20px"></span><span class="icon">▶</span>˚a thought</td>
+            <td class="col-type">folder</td>
+          </tr>
+          <tbody id="o7-thought" class="children">
+            <tr class="file"><td class="col-name"><span style="display:inline-block;width:40px"></span><span class="icon">—</span><a href="#">note_A string of code.pdf</a></td><td class="col-type">pdf</td></tr>
+            <tr class="file"><td class="col-name"><span style="display:inline-block;width:40px"></span><span class="icon">—</span><a href="#">note_House of ideas.pdf</a></td><td class="col-type">pdf</td></tr>
+            <tr class="file"><td class="col-name"><span style="display:inline-block;width:40px"></span><span class="icon">—</span><a href="#">note_Less than vision.pdf</a></td><td class="col-type">pdf</td></tr>
+            <tr class="file"><td class="col-name"><span style="display:inline-block;width:40px"></span><span class="icon">—</span><a href="#">note_More than words.pdf</a></td><td class="col-type">pdf</td></tr>
+          </tbody>
+          <tr class="folder toggle" onclick="toggleDir('o7-sound')">
+            <td class="col-name"><span style="display:inline-block;width:20px"></span><span class="icon">▶</span>˚the sound</td>
+            <td class="col-type">folder</td>
+          </tr>
+          <tbody id="o7-sound" class="children">
+            <tr class="folder"><td class="col-name"><span style="display:inline-block;width:40px"></span><span class="icon">—</span>ØɅ_A soft genesis.</td><td class="col-type">folder</td></tr>
+            <tr class="folder toggle" onclick="toggleDir('o7-l1')">
+              <td class="col-name"><span style="display:inline-block;width:40px"></span><span class="icon">▶</span>Ʌ1_In this vast multiverse.</td>
+              <td class="col-type">folder</td>
+            </tr>
+            <tbody id="o7-l1" class="children">
+              <tr class="folder"><td class="col-name"><span style="display:inline-block;width:60px"></span><span class="icon">—</span>An old air.</td><td class="col-type">folder</td></tr>
+              <tr class="folder"><td class="col-name"><span style="display:inline-block;width:60px"></span><span class="icon">—</span>Lookin' For love.</td><td class="col-type">folder</td></tr>
+              <tr class="folder"><td class="col-name"><span style="display:inline-block;width:60px"></span><span class="icon">—</span>Playmate Data Sheet</td><td class="col-type">folder</td></tr>
+              <tr class="folder"><td class="col-name"><span style="display:inline-block;width:60px"></span><span class="icon">—</span>Ready as ever.</td><td class="col-type">folder</td></tr>
+              <tr class="folder"><td class="col-name"><span style="display:inline-block;width:60px"></span><span class="icon">—</span>The first frame.</td><td class="col-type">folder</td></tr>
+              <tr class="folder toggle" onclick="toggleDir('o7-epilogue')">
+                <td class="col-name"><span style="display:inline-block;width:60px"></span><span class="icon">▶</span>˚ʌ1_epilogue</td>
+                <td class="col-type">folder</td>
+              </tr>
+              <tbody id="o7-epilogue" class="children">
+                <tr class="folder"><td class="col-name"><span style="display:inline-block;width:80px"></span><span class="icon">—</span>One last thought.</td><td class="col-type">folder</td></tr>
+                <tr class="folder"><td class="col-name"><span style="display:inline-block;width:80px"></span><span class="icon">—</span>The last sound.</td><td class="col-type">folder</td></tr>
+              </tbody>
+            </tbody>
+            <tr class="folder"><td class="col-name"><span style="display:inline-block;width:40px"></span><span class="icon">—</span>Ʌ2_A checked mate. (pending)</td><td class="col-type">folder</td></tr>
+          </tbody>
+        </tbody>
+
+      </tbody>
+    </table>
+  </div>
+
+  <footer>
+    355 directories &nbsp;·&nbsp; 262 files &nbsp;·&nbsp; thecoais.github.io/civ_The-flow
+  </footer>
+
+  <script>
+    function toggleDir(id) {
+      const el = document.getElementById(id);
+      if (!el) return;
+      el.classList.toggle('open');
+
+      // flip the arrow on the trigger row
+      const trigger = el.previousElementSibling;
+      if (trigger) {
+        const icon = trigger.querySelector('.icon');
+        if (icon) {
+          icon.textContent = el.classList.contains('open') ? '▼' : '▶';
+        }
+      }
+    }
+  </script>
+
+</body>
+</html>
